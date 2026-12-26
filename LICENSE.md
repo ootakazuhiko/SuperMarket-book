@@ -10,6 +10,8 @@
 
 詳細：https://creativecommons.org/licenses/by-nc-sa/4.0/
 
+本書のコンテンツおよび出版用のコード・依存関係等に関する適用範囲は [LICENSE-SCOPE.md](LICENSE-SCOPE.md) を参照してください。
+
 ## 商用利用について
 
 ### 商用利用の定義

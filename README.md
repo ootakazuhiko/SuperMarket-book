@@ -138,7 +138,7 @@
 
 - **GitHub**: https://github.com/ootakazuhiko/SuperMarket-book
 - **GitHub Pages**: https://ootakazuhiko.github.io/SuperMarket-book/
-- **ライセンス**: MIT
+- **書籍のライセンス**: CC BY-NC-SA 4.0（商用利用は別途許諾）
 
 ## 技術的詳細
 
@@ -179,11 +179,11 @@ SuperMarket-book/
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-本書は **Creative Commons BY-NC-SA 4.0** の下で公開されています。
+本書の文章・図表・オリジナルの学習教材は **Creative Commons BY-NC-SA 4.0** の下で公開されています。表示・非営利・継承の条件に従って利用できます。出版用テンプレート、依存関係、第三者著作物等には各権利者のライセンスが適用されます。適用範囲は [LICENSE-SCOPE.md](LICENSE-SCOPE.md) をご確認ください。
 
 ### 🔓 自由な利用
 - 非営利目的での利用・改変・再配布が可能
-- 教育機関での利用歓迎
+- 非営利の教育・研究目的での利用歓迎
 - 個人学習での自由な活用
 
 ### 💼 商用利用

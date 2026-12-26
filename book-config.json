@@ -5,7 +5,7 @@
     "author": {
       "name": "太田和彦",
       "organization": "ITDO Inc.",
-      "email": "knowledge@itdo.jp"
+      "email": "ootakazuhiko@gmail.com"
     },
     "description": "紙と鉛筆で一つの店を追い、仕入れ、値付け、簿記、会計、税務、監査と経営判断を学ぶ中学生向けの本。ゲームの操作や記録は不要です。",
     "language": "ja",
@@ -25,8 +25,8 @@
     "repository": {
       "github": "https://github.com/ootakazuhiko/SuperMarket-book"
     },
-    "copyright": "© 2025 ITDO Inc. All rights reserved.",
-    "license": "MIT"
+    "copyright": "© 2025 太田和彦 (Kazuhiko Ota)",
+    "license": "CC-BY-NC-SA-4.0"
   },
   "build": {
     "outputFormats": [
