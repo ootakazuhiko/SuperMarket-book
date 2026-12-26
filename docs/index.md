@@ -57,9 +57,9 @@ title: ホーム
 
 ## 📄 ライセンス
 
-本書はCreative Commons BY-NC-SA 4.0ライセンスで公開されています。
+本書の文章・図表・オリジナルの学習教材は[CC BY-NC-SA 4.0（表示・非営利・継承）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ja)で公開されています。
 
-🔓 教育・研究・個人学習での利用は自由ですが、💼 商用利用には事前許諾が必要です。[詳細なライセンス条件](https://github.com/ootakazuhiko/SuperMarket-book/blob/main/LICENSE.md)
+非営利の教育・研究・個人学習には、表示・継承などのライセンス条件の範囲で利用できます。商用利用には別途許諾が必要です。[詳細なライセンス条件](https://github.com/ootakazuhiko/SuperMarket-book/blob/main/LICENSE.md)・[適用範囲](https://github.com/ootakazuhiko/SuperMarket-book/blob/main/LICENSE-SCOPE.md)
 
 ---
 
