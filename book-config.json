@@ -7,12 +7,19 @@
       "organization": "ITDO Inc.",
       "email": "knowledge@itdo.jp"
     },
-    "description": "人気ゲーム「Supermarket Simulator」を題材に、中学生でも理解できる経営学の基本を学ぶ実践的な入門書。店舗設計、在庫管理、価格戦略、財務管理まで、ゲームプレイを通じて本格的なビジネス知識を習得。",
+    "description": "紙と鉛筆で一つの店を追い、仕入れ、値付け、簿記、会計、税務、監査と経営判断を学ぶ中学生向けの本。ゲームの操作や記録は不要です。",
     "language": "ja",
     "version": "1.0.0",
     "publisher": "ITDO Inc.",
     "isbn": "",
-    "keywords": ["経営学", "ビジネス", "シミュレーション", "ゲーム学習", "中学生向け", "Supermarket Simulator"],
+    "keywords": [
+      "経営学",
+      "ビジネス",
+      "シミュレーション",
+      "ゲーム学習",
+      "中学生向け",
+      "Supermarket Simulator"
+    ],
     "category": "ビジネス・経済",
     "targetAudience": "中学生（12-15歳）",
     "repository": {
@@ -22,7 +29,11 @@
     "license": "MIT"
   },
   "build": {
-    "outputFormats": ["html", "pdf", "epub"],
+    "outputFormats": [
+      "html",
+      "pdf",
+      "epub"
+    ],
     "theme": "modern",
     "codeTheme": "github",
     "generateTOC": true,
@@ -39,7 +50,7 @@
   },
   "structure": {
     "introduction": {
-      "title": "はじめに",
+      "title": "まえがき",
       "enabled": true
     },
     "chapters": [
@@ -57,43 +68,43 @@
       },
       {
         "number": 3,
-        "title": "商品仕入れと在庫管理",
+        "title": "仕入れと在庫の科学",
         "file": "chapter03.md",
         "enabled": true
       },
       {
         "number": 4,
-        "title": "価格戦略と利益管理",
+        "title": "価格戦略の考え方",
         "file": "chapter04.md",
         "enabled": true
       },
       {
         "number": 5,
-        "title": "顧客サービスとブランド構築",
+        "title": "顧客満足度の管理",
         "file": "chapter05.md",
         "enabled": true
       },
       {
         "number": 6,
-        "title": "財務管理と資金調達",
+        "title": "成長戦略と投資判断",
         "file": "chapter06.md",
         "enabled": true
       },
       {
         "number": 7,
-        "title": "データ分析と意思決定",
+        "title": "お金の流れを理解する",
         "file": "chapter07.md",
         "enabled": true
       },
       {
         "number": 8,
-        "title": "成長戦略と投資判断",
+        "title": "データで経営を改善する",
         "file": "chapter08.md",
         "enabled": true
       },
       {
         "number": 9,
-        "title": "実世界への応用と次のステップ",
+        "title": "現実世界のビジネスへ",
         "file": "chapter09.md",
         "enabled": true
       }
@@ -101,7 +112,7 @@
     "appendices": [
       {
         "letter": "A",
-        "title": "ビジネス計算式集",
+        "title": "計算式一覧",
         "file": "appendix-a.md",
         "enabled": true
       },
@@ -143,8 +154,16 @@
       "order": 3
     }
   ],
-  "excludePatterns": ["*.tmp", "draft.md", "notes.md"],
-  "contentExcludePatterns": ["<!-- PRIVATE:", "<!-- TODO:", "<!-- DRAFT:"],
+  "excludePatterns": [
+    "*.tmp",
+    "draft.md",
+    "notes.md"
+  ],
+  "contentExcludePatterns": [
+    "<!-- PRIVATE:",
+    "<!-- TODO:",
+    "<!-- DRAFT:"
+  ],
   "features": {
     "search": true,
     "darkMode": true,
