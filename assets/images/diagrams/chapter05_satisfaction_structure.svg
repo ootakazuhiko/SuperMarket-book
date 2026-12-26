@@ -105,7 +105,7 @@
   
   <rect x="550" y="300" width="150" height="80" class="result-box"/>
   <text x="625" y="325" class="text-main">不満</text>
-  <text x="625" y="340" class="text-secondary">体験 < 期待</text>
+  <text x="625" y="340" class="text-secondary">体験 &lt; 期待</text>
   <text x="625" y="355" class="text-secondary">期待を下回る</text>
   
 </svg>

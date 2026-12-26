@@ -11,30 +11,39 @@ title: ホーム
   <img src="{{ '/cover.png' | relative_url }}" alt="スーパーマーケットシミュレーターから学ぶ経営学入門 表紙" style="max-width: 400px; width: 100%; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);">
 </div>
 
-## 概要
+## 店長、今日のもうけはいくら？
 
-人気ゲーム「Supermarket Simulator」を題材に、中学生でも理解できる経営学の基本を学ぶ実践的な入門書。店舗設計、在庫管理、価格戦略、財務管理まで、ゲームプレイを通じて本格的なビジネス知識を習得。
+ぶどうジュースを６本売ったのに、レジの現金は900円減った。棚に残った商品を見ながら、黒字か赤字か考えてみよう。
 
-## 目次
+紙と鉛筆だけで読めます。ゲームの経験や記録は不要です。短く読むなら、各章の冒頭の「店長ノート」から始めてください。
 
-### はじめに
-- [はじめに](introduction/)
+**簿記から読みたい人へ**　[第１章の取引](chapters/chapter01) → [第３章の在庫](chapters/chapter03) → [第７章の仕訳と決算](chapters/chapter07) → [第８章の発注](chapters/chapter08)。
 
-### 本編
-- [第1章: お店を開こう！ - 小売業の基本](chapters/chapter01)
-- [第2章: データで判断しよう - 経営分析入門](chapters/chapter02)
-- [第3章: 在庫の科学 - 需要予測と発注管理](chapters/chapter03)
-- [第4章: 売り場の心理学 - 顧客行動と店舗設計](chapters/chapter04)
-- [第5章: お客様は神様？ - 顧客満足とクレーム対応](chapters/chapter05)
-- [第6章: 働く人を大切に - 従業員管理とモチベーション](chapters/chapter06)
-- [第7章: お金の流れを理解する - キャッシュフロー経営](chapters/chapter07)
-- [第8章: 成長し続ける経営 - 事業拡大と多店舗展開](chapters/chapter08)
-- [第9章: 君も経営者になれる！ - ビジネスプラン作成](chapters/chapter09)
+## 店長ノートで試してみよう
 
-### 付録
-- [付録A: 基本的な計算式集](appendices/appendix-a)
-- [付録B: 用語集](appendices/appendix-b)
-- [付録C: 参考文献・推薦図書](appendices/appendix-c)
+- [親子で解く店長ノート（PDF・A5判８ページ）](assets/learning/store-manager.pdf)　仕入れの記録から始めて、翌日の発注を決める。紙と鉛筆で約15分。
+- [答えを開きながら読む全９章（１ファイル版HTML）](assets/learning/store-manager.html)　先に自分で考えてから「答え合わせ」を開こう。保存すれば本文と図はオフラインでも読める。
+
+「試してみよう」は自由課題です。ゲームで確かめるなら、気になる商品を一つ選んでみましょう。写真や録画は不要です。
+
+## まえがきと本編
+
+- [まえがき](introduction/)
+- [第1章　ゲームで学ぶ経営の基本](chapters/chapter01)
+- [第2章　店舗設計と顧客導線](chapters/chapter02)
+- [第3章　仕入れと在庫の科学](chapters/chapter03)
+- [第4章　価格戦略の考え方](chapters/chapter04)
+- [第5章　顧客満足度の管理](chapters/chapter05)
+- [第6章　成長戦略と投資判断](chapters/chapter06)
+- [第7章　お金の流れを理解する](chapters/chapter07)
+- [第8章　データで経営を改善する](chapters/chapter08)
+- [第9章　現実世界のビジネスへ](chapters/chapter09)
+
+## 付録
+
+- [付録A　計算式一覧](appendices/appendix-a)
+- [付録B　用語集](appendices/appendix-b)
+- [付録C　参考資料](appendices/appendix-c)
 
 ---
 
